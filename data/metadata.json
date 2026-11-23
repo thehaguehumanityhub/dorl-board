@@ -88,6 +88,14 @@
   "ok": true,
   "tries": 1
  },
+ "https://globalvoices.org/2026/11/11/justice-is-the-infrastructure-the-world-keeps-forgetting/": {
+  "desc": "Physical infrastructure cannot deliver its promised benefits when the institutions and mechanisms for resolving grievances are inaccessible, ineffective or distrusted.",
+  "event_date": "",
+  "ok": true,
+  "site": "Global Voices",
+  "title": "Justice is the infrastructure the world keeps forgetting",
+  "tries": 1
+ },
  "https://icanpeacework.org/2026/09/announcing-icans-2026-forum/": {
   "desc": "September 29 - October 2, 2026 – The Hague, The NetherlandsSecurity Reimagined, the 2026 ICAN Women, Peace, and Security (WPS) Forumoffers a powerful alternative to the dominant global security discourse. Led by women and unapologetically grounded in lived exp",
   "event_date": "",
@@ -118,6 +126,14 @@
   "ok": true,
   "site": "",
   "title": "15th UN Crime Congress - Customary and Informal Justice Ancillary Meeting · Luma",
+  "tries": 1
+ },
+ "https://mailchi.mp/democratiecoalitie/uitnodiging-fan-democratie-najaar-4694106": {
+  "desc": "",
+  "event_date": "",
+  "ok": true,
+  "site": "",
+  "title": "Onze Concept DemocratieAgenda 2027",
   "tries": 1
  },
  "https://news.un.org/en/story/2026/07/1168025": {
@@ -250,6 +266,14 @@
   "ok": true,
   "site": "The Hague Humanity Hub",
   "title": "The Hague Justice Week",
+  "tries": 1
+ },
+ "https://www.humanityhub.org/the-hague-justice-week/justice-week-programme/": {
+  "desc": "The Hague Justice Week programme: 16-20 November 2026, in The Hague and online. Filter by theme, day and format, and secure your spot.",
+  "event_date": "",
+  "ok": true,
+  "site": "The Hague Humanity Hub",
+  "title": "The Hague Justice Week Programme",
   "tries": 1
  },
  "https://www.icc-cpi.int/news/said-case-icc-trial-chamber-vi-deliver-trial-judgment-23-september-2026": {
