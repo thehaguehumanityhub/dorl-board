@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Democracy and Rule of Law board embed for humanityhub.org.
 
-Weekly pipeline (run by GitHub Actions):
+Daily pipeline (run by GitHub Actions):
   1. Fetch the public Trello board through the official REST API.
   2. Enrich each link card with the source page's own metadata
      (title, summary, event date), cached in data/metadata.json so

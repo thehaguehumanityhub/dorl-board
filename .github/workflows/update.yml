@@ -2,7 +2,7 @@ name: Update board embed
 
 on:
   schedule:
-    - cron: "17 5 * * 1"   # Mondays 05:17 UTC (07:17 in The Hague in summer, 06:17 in winter)
+    - cron: "17 5 * * *"   # Daily 05:17 UTC (07:17 in The Hague in summer, 06:17 in winter)
   workflow_dispatch:        # "Run workflow" button for manual updates
 
 permissions:
@@ -33,7 +33,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "Weekly board update $(date -u +%F)"
+            git commit -m "Board update $(date -u +%F)"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
