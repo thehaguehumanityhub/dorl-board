@@ -2,7 +2,7 @@
 
 Shows the public Trello board of the Democracy and Rule of Law Collective on humanityhub.org as a tabbed browser, styled with the site's own design tokens.
 
-**How it works:** every Monday a GitHub Action reads the board through the Trello API, fetches each link's title, summary and event date from the source page, and rebuilds `dorl-embed.html`. The website loads that file through jsDelivr with a Shortcoder snippet. No iframe, so the site's CSP is not involved.
+**How it works:** every morning a GitHub Action reads the board through the Trello API, fetches each link's title, summary and event date from the source page, and rebuilds `dorl-embed.html`. The website loads that file through jsDelivr with a Shortcoder snippet. No iframe, so the site's CSP is not involved.
 
 ## Files
 
@@ -12,7 +12,7 @@ Shows the public Trello board of the Democracy and Rule of Law Collective on hum
 | `template.html` | Layout and styling (the tabbed browser) |
 | `overrides.json` | Manual title or summary fixes for individual cards |
 | `data/metadata.json` | Cache of fetched page metadata (created automatically) |
-| `.github/workflows/update.yml` | Weekly schedule, Mondays 05:17 UTC, plus a manual button |
+| `.github/workflows/update.yml` | Daily schedule, 05:17 UTC, plus a manual button |
 | `shortcoder-snippet.html` | Paste into Shortcoder as `dorl-board` |
 
 ## One-off setup
